@@ -9,6 +9,7 @@ usuarios-productos
 # Archivos de prueba y temporales
 *.tmp
 test.png
+mi-sistema.zip
 
 # Entornos virtuales o caches
 __pycache__/
